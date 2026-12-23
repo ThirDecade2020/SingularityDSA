@@ -21,17 +21,17 @@ beginning with the smallest meaningful programming challenges.
 | Interface | Native HTML, CSS, JavaScript |
 | Backend | Cloudflare Worker |
 | Hosting | Cloudflare Workers static assets |
-| AI Tutor | Cloudflare Workers AI, Qwen3-30B-A3B |
+| AI Tutor | Cloudflare Workers AI, Qwen 3.8 27B |
 | API | POST /api/tutor |
 | Rate limiting | 10 requests per 60 seconds per visitor key |
 | Source of truth | GitHub main |
-| Deployment | Wrangler CLI |
+| Deployment | GitHub main with Cloudflare automatic builds |
 
 The application avoids unnecessary frameworks, databases, and infrastructure.
 
 ## MVP 001 — Progress
 
-- [x] Five atomic Python programming challenges
+- [x] 25 atomic Python programming challenges across five categories
 - [x] Ten-step DSA Deep Knowledge methodology
 - [x] Interactive code editor and basic feedback
 - [x] Timed and untimed learning controls
@@ -42,10 +42,32 @@ The application avoids unnecessary frameworks, databases, and infrastructure.
 - [x] Live production AI inference verification
 - [x] Production security-header verification
 - [ ] Complete browser acceptance testing
-- [ ] Expanded challenge library
+- [x] Expanded challenge library
 - [ ] Persistent learner progress
 
 Implemented features are not necessarily comprehensively validated.
+
+## Curriculum
+
+| Category | Challenges |
+|---|---:|
+| Foundations | 5 |
+| Data & Expressions | 5 |
+| Control Flow | 5 |
+| Data Structures | 5 |
+| Problem Solving | 5 |
+| **Total** | **25** |
+
+The learning evaluator supports a bounded Python subset covering
+variables, arithmetic, comparisons, conditions, loops, collections,
+functions, accumulation, and linear search.
+
+Execution tracing supports challenge-specific validation.
+Statement and iteration limits constrain execution.
+This evaluator does not provide a complete Python runtime.
+
+The interface includes collapsible categories, completion counters,
+and mobile navigation between Challenges, Learn, and Code.
 
 ## Production Security
 
@@ -101,6 +123,8 @@ introduced only when it provides demonstrated value.
 | [#13](https://github.com/ThirDecade2020/SingularityDSA/issues/13) | Singularity Tutor |
 
 | [#15](https://github.com/ThirDecade2020/SingularityDSA/issues/15) | Singularity Documentation Implementation |
+| [#16](https://github.com/ThirDecade2020/SingularityDSA/issues/16) | Singularity Secret Security Audit |
+| [#17](https://github.com/ThirDecade2020/SingularityDSA/issues/17) | Singularity Terminal Engineering |
 
 **Central registry:** [SET Engineering Toolkit #14](https://github.com/ThirDecade2020/SingularityDSA/issues/14)
 
@@ -116,7 +140,7 @@ Production Deployment → Production Verification → Documentation**
 Our AI Tutor implementation demonstrates this process:
 
 - **Code Construction (#2):** Built the application and Worker backend.
-- **Intelligence Integration (#7):** Integrated Qwen3 through Workers AI.
+- **Intelligence Integration (#7):** Integrated Qwen 3.8 27B through Workers AI.
 - **Verification (#10):** Tested syntax, inference, input limits, and rate limiting.
 - **Distribution (#5):** Deployed and verified the production application.
 - **Interface Construction (#11):** Built the interactive learning environment.
@@ -140,22 +164,28 @@ Deployment inspection:
 
     npx wrangler deploy --dry-run
 
-Intentional production deployment:
+Automated regression tests:
 
-    npx wrangler deploy
+    node --test tests/*.test.cjs
+
+Production deployment:
+
+Publish verified changes to GitHub main through the GitHub web
+interface or API. Cloudflare automatically builds and deploys
+the connected production branch.
 
 Production verification:
 
     curl -sSI https://dsa.singularitymachines.si
 
-Local deployments and GitHub updates are separate operations.
-Keeping them synchronized is an explicit engineering responsibility.
+Verify deployed assets, security headers, and AI Tutor responses.
+Keep local source, GitHub, and production synchronized.
 
 ## SET Agent Maturity and Selection
 
 **Canonical registry:** [SET Issue #14](https://github.com/ThirDecade2020/SingularityDSA/issues/14)
 
-SET currently registers 13 engineering agents.
+SET currently registers 15 engineering agents.
 
 - **Concept:** Responsibilities and workflow defined.
 - **Implemented:** Workflow applied to a real engineering task.
@@ -230,3 +260,52 @@ SET captures the reusable engineering knowledge.**
 - Establish a verified rollback reference.
 
 **Release status:** Deployed; documentation reconciliation in progress.
+
+## Production Release — Curriculum Expansion (2026-12-23)
+
+### Implemented Changes
+
+- Expanded the curriculum from 5 to 25 challenges.
+- Organized challenges into five progressive categories.
+- Extended the bounded Python learning evaluator.
+- Added execution tracing and challenge integrity validation.
+- Added six automated regression test files.
+- Added responsive category navigation and progress counters.
+- Added sticky mobile navigation and reduced-motion support.
+- Added favicon assets and social preview imagery.
+- Updated the production image security policy.
+- Restored AI Tutor inference using Qwen 3.8 27B.
+
+### Release Evidence
+
+- Curriculum commit `e5104ccc1d827e6256d539101fc1848c4a818624`
+- Tutor repair commit `7ebddd627690508f4b9302b59eb126a28f76b5b0`
+- Curriculum Worker version `489ee2cb-2d02-4176-af4b-911c429cbb67`
+- All 25 starter solutions passed local evaluation.
+- All five curriculum categories were verified locally.
+- Eight deployed static assets matched local release content.
+- Production security headers were verified.
+- Production Tutor API returned HTTP 200 after the model repair.
+- Chrome confirmed contextual tutoring on Challenge 25.
+- Desktop and simulated mobile layouts were inspected.
+
+### Recovery Considerations
+
+The previous curriculum baseline is commit
+`1caf9cd65536478dfc9e0c8c0cdde4992c09b55b`.
+
+Earlier revisions reference a retired AI model.
+Preserve a supported model when recovering earlier application code.
+Cloudflare response header rules require separate reconciliation.
+
+### Outstanding Verification
+
+- [ ] Complete browser and accessibility acceptance testing.
+- [ ] Implement persistent learner progress.
+- [ ] Record the final Tutor repair deployment version.
+- [ ] Reconcile relevant SET issues and milestones.
+- [ ] Verify README publication.
+- [ ] Verify rollback procedures.
+
+**Release status** — Production functionality verified.
+Documentation reconciliation remains in progress.
