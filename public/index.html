@@ -6,6 +6,22 @@
   <meta name="theme-color" content="#080a0b">
   <meta name="description" content="Master programming, data structures, and algorithms from first principles.">
   <title>Singularity DSA | Master the Fundamentals</title>
+  <link rel="canonical" href="https://dsa.singularitymachines.si/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Singularity DSA">
+  <meta property="og:title" content="Singularity DSA | Master the Fundamentals">
+  <meta property="og:description" content="Master programming, data structures, and algorithms from first principles.">
+  <meta property="og:url" content="https://dsa.singularitymachines.si/">
+  <meta property="og:image" content="https://dsa.singularitymachines.si/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Singularity DSA — Master the Fundamentals">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -28,14 +44,20 @@
          One challenge at a time.</p>
     </section>
 
+    <nav class="mobile-navigation" aria-label="Workspace shortcuts">
+      <a href="#challenges">Challenges</a>
+      <a href="#learn">Learn</a>
+      <a href="#code">Code</a>
+    </nav>
+
     <section class="workspace" aria-label="Learning workspace">
-      <aside class="panel challenges">
+      <aside id="challenges" class="panel challenges" tabindex="-1">
         <h2>Atomic Challenges</h2>
         <p class="panel-subtitle">LEVEL 01 · EASY</p>
         <nav id="challenge-list" aria-label="Challenges"></nav>
       </aside>
 
-      <section class="panel learning">
+      <section id="learn" class="panel learning" tabindex="-1">
         <div class="section-heading">
           <span class="eyebrow">DEEP KNOWLEDGE METHOD</span>
           <span id="step-counter">01 / 10</span>
@@ -98,7 +120,7 @@
         </div>
       </section>
 
-      <section class="panel practice">
+      <section id="code" class="panel practice" tabindex="-1">
         <div class="section-heading">
           <span class="eyebrow">PYTHON WORKSPACE</span>
           <span class="difficulty">EASY</span>
