@@ -1,18 +1,130 @@
+<div align="center">
+
+<a href="https://dsa.singularitymachines.si">
+<img src="public/social-preview.png" width="100%" alt="Singularity DSA">
+</a>
+
 # Singularity DSA
 
-Learn programming, data structures, and algorithms from first principles.
+### Learn to code. Prove your skills. Unlock opportunity.
 
-**Production:** https://dsa.singularitymachines.si
+[![License](https://img.shields.io/badge/License-MIT-60ff9c?style=for-the-badge)](LICENSE)
+![Challenges](https://img.shields.io/badge/Challenges-25-b784ff?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-Level%2001-3776AB?style=for-the-badge)
+![Free](https://img.shields.io/badge/Free-For%20Everyone-60ff9c?style=for-the-badge)
 
-A Singularity Machines application and a working implementation of the
-**Singularity Engineering Template (SET)**.
+[**🚀 Start Learning Free**](https://dsa.singularitymachines.si) ·
+[**🌐 Singularity Machines**](https://singularitymachines.si) ·
+[**🤝 Contribute**](https://github.com/ThirDecade2020/SingularityDSA/issues)
 
-**Maximum Control. Minimum Abstraction.**
+</div>
 
-## Mission
+---
 
-Develop exceptional engineers through progressive, interactive learning,
-beginning with the smallest meaningful programming challenges.
+## A better way to discover engineering talent
+
+We believe everyone deserves the opportunity to learn programming
+and demonstrate what they can build.
+
+Singularity DSA is a free, open-source learning platform built
+around a simple vision.
+
+**Learn on the same platform companies can use to assess your skills.**
+
+No paywall to begin learning. No proprietary curriculum lock-in.
+An open invitation to learners, educators, engineers, and employers.
+
+## One platform. Three communities.
+
+| 🎓 Learners | 🏢 Companies | 🛠️ Contributors |
+|---|---|---|
+| Learn for free | Explore practical assessments | Build new challenges |
+| Practice Python | Evaluate reasoning | Improve the evaluator |
+| Receive AI guidance | Design relevant exercises | Expand the curriculum |
+| Develop confidence | Discover emerging talent | Shape the platform |
+
+## 🧠 Learn from first principles
+
+Every challenge begins with a fundamental concept and encourages
+learners to explain their reasoning, experiment with code, and
+understand their results.
+
+| Category | Curriculum | Challenges |
+|---|---|---:|
+| 01 | Foundations | 5 |
+| 02 | Data & Expressions | 5 |
+| 03 | Control Flow | 5 |
+| 04 | Data Structures | 5 |
+| 05 | Problem Solving | 5 |
+| | **Total** | **25** |
+
+### Available today
+
+- ✅ 25 progressive programming challenges
+- ✅ Ten-step Deep Knowledge Method
+- ✅ Interactive Python subset evaluator
+- ✅ AI-powered tutoring
+- ✅ Timed and untimed practice
+- ✅ Challenge integrity validation
+- ✅ Desktop and mobile interfaces
+- ✅ Free access and MIT licensing
+
+[**Start your first challenge →**](https://dsa.singularitymachines.si)
+
+---
+
+## 🏢 For companies
+
+### Hire for demonstrated ability.
+
+Imagine candidates practicing in the same environment where
+they demonstrate their engineering skills during an interview.
+
+We invite companies to explore the platform, experiment with
+the curriculum, and help us develop better technical assessments.
+
+### Assessment roadmap
+
+- [ ] Company-defined coding challenges
+- [ ] Dedicated assessment sessions
+- [ ] Configurable AI assistance
+- [ ] Candidate reasoning and solution review
+- [ ] Transparent scoring criteria
+- [ ] Interview simulation
+- [ ] Employer assessment dashboards
+
+These capabilities are planned. The current release provides
+the interactive learning and practice environment.
+
+---
+
+## 🌍 Open by design
+
+Free to learn. Free to inspect. Free to build upon.
+
+Under the MIT License, individuals and organizations may use,
+modify, distribute, and commercialize this software subject
+to the license conditions.
+
+We welcome contributions from around the world.
+
+- **Students** — Tell us what makes learning difficult.
+- **Educators** — Help design meaningful exercises.
+- **Engineers** — Improve the software and evaluator.
+- **Companies** — Help define practical assessment requirements.
+
+[Open an issue](https://github.com/ThirDecade2020/SingularityDSA/issues/new) ·
+[View the license](LICENSE) ·
+[Explore the source](public/app.js)
+
+⭐ **Star this repository to support accessible programming education.**
+
+---
+
+## ⚙️ Engineering documentation
+
+<details>
+<summary><strong>Architecture, implementation, security, SET and release history</strong></summary>
 
 ## Production Architecture
 
@@ -309,3 +421,15 @@ Cloudflare response header rules require separate reconciliation.
 
 **Release status** — Production functionality verified.
 Documentation reconciliation remains in progress.
+
+</details>
+
+---
+
+<div align="center">
+
+### Built by [Singularity Machines](https://singularitymachines.si)
+
+**Maximum Opportunity. Minimum Barriers.**
+
+</div>
