@@ -1,4 +1,4 @@
-const MODEL = "@cf/qwen/qwen3-30b-a3b-fp8";
+const MODEL = "@cf/qwen/qwen3.8-27b";
 
 export default {
   async fetch(request, env) {
